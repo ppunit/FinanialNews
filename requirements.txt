@@ -1,0 +1,6 @@
+langchain
+langchain-community
+unstructured
+libmagic
+python-magic
+langchain-text-splitters

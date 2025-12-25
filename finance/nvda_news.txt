@@ -1,0 +1,70 @@
+# NVIDIA Technical Product Documentation
+
+  > Collection of NVIDIA Technical Documentation llms.txt files for AI user agents. Content is in English. Last updated 6th November 2025.
+
+## NVIDIA Cosmos 
+
+- [NVIDIA Cosmos](https://docs.nvidia.com/cosmos/llms.txt): LLMS.txt for NVIDIA Cosmos.Suite of models, ontologies, and benchmarks to enable multimodal LLMs to generate physically-grounded responses
+
+## NVIDIA CUDA Toolkit
+
+- [NVIDIA CUDA Toolkit](https://docs.nvidia.com/cuda/llms.txt): LLMs.txt for NVIDIA CUDA Toolkit. Development environment for creating high performance GPU-accelerated applications with libraries, compilers, and debugging tools. 
+
+## NVIDIA Dynamo
+
+- [NVIDIA Dynamo](https://docs.nvidia.com/dynamo/llms.txt): LLMs.txt for NVIDIA Dynamo. High-throughput, low-latency inference framework designed for serving generative AI and reasoning models in multi-node distributed environments.
+
+## NVIDIA Jetson Software
+
+- [NVIDIA Jetson Software](https://docs.nvidia.com/jetson/llms.txt): LLMs.txt for NVIDIA Jetson Software.Edge software platform for real-time AI and robotics suporting all NVIDIA Jetson hardware
+
+## NVIDIA NeMo Agent Toolkit
+
+- [NVIDIA NeMo Agent Toolkit](https://docs.nvidia.com/nemo/agent-toolkit/llms.txt): LLMs.txt for NVIDIA NeMo Agent Framework. Open-source library that provides framework-agnostic profiling, evaluation, and optimization for AI agent systems.
+
+## NVIDIA NIM
+
+- [NVIDIA NIM](https://docs.nvidia.com/nim/llms.txt): LLMs.txt for NVIDIA NIM. Containers to self-host GPU-accelerated inferencing microservices for pretrained and customized AI models. 
+
+## NVIDIA NeMo Microservices
+
+- [NVIDIA NeMo Microservices](https://docs.nvidia.com/nemo/microservices/llms.txt): LLMs.txt for NVIDIA NeMo Microservices. API-first modular set of tools to customize, evaluate, and secure large language and embedding models on-premise or in the cloud.
+
+## NVIDIA NeMo Framework
+
+- [NVIDIA NeMo Framework](https://docs.nvidia.com/nemo-framework/llms.txt): LLMs.txt for NVIDIA NeMo Framework. Cloud-native framework to create, customize, and deploy new generative AI models by leveraging existing code and pretrained model checkpoints.
+
+## NVIDIA NeMo RL
+
+- [NVIDIA NeMo RL](https://docs.nvidia.com/nemo/rl/llms.txt):LLMs.txt for NVIDIA NeMo RL.Open-source post-training library to streamline and scale reinforcement learning methods for multimodal models (LLMs, VLMs etc).
+ 
+## NVIDIA NeMo Curator
+
+- [NVIDIA NeMo Curator](https://docs.nvidia.com/nemo/curator/llms.txt): LLMs.txt for NVIDIA NeMo Curator. Open-source, enterprise-grade toolkit for scalable, privacy-aware data curation across text, image, video, and audio modalities.
+
+## NVIDIA NeMo Guardrails
+
+- [NVIDIA NeMo Guardrails](https://docs.nvidia.com/nemo/guardrails/llms.txt): LLMs.txt for NVIDIA NeMo Guardrails. Open-source toolkit for easily adding programmable guardrails to LLM-based conversational systems. 
+
+## NVIDIA NeMo Retriever
+
+- [NVIDIA NeMo Retriever](https://docs.nvidia.com/nemo/retriever/latest/llms.txt): LLMS.txt for NVIDIA NeMo Retriever.Collection of microservices for building and scaling multimodal data extraction, embedding, and reranking pipelines 
+
+## NVIDIA Nemotron
+
+- [NVIDIA Nemotron Documentation on HuggingFace](https://huggingface.co/docs/transformers/en/model_doc/nemotron.md): Family of open models with open weights, training data, and recipes for building specialized AI agents.
+
+## NVIDIA NIM
+
+- [NVIDIA NIM](https://docs.nvidia.com/nim/llms.txt): LLMs.txt for NVIDIA NIM. Containers to self-host GPU-accelerated inferencing microservices for pretrained and customized AI models. 
+
+## NVIDIA Parabricks
+
+- [NVIDIA Parabricks](https://docs.nvidia.com/clara/parabricks/llms.txt): LLMs.txt for NVIDIA Parabricks. Free software suite for performing secondary analysis of next-generation sequencing (NGS) DNA and RNA data. 
+
+## NVIDIA Riva
+
+- [NVIDIA Riva](https://docs.nvidia.com/deeplearning/riva/llms.txt): LLMs.txt for NVIDIA RIVA. GPU-accelerated SDK for building Speech and Conversational AI applications.
+
+
+ 
